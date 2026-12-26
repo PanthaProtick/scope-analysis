@@ -109,11 +109,11 @@ This is a feasibility check, not a publishable result.
 
 ## What comes next
 
-1. **Check the data:** can TCGA gene expression be prepared in the format that SurvPath and MoME expect?
-2. **Write the test plan first:** one page, with the decision rule fixed before any results exist.
+1. **Check the data (done):** TCGA gene expression can be prepared for SurvPath and MoME. See [gonogo/README.md](gonogo/README.md).
+2. **Agree the test plan (done):** [gonogo/PLAN.md](gonogo/PLAN.md) fixes the decision rule before any results exist.
 3. **Run the go/no-go test:** ABMIL, SurvPath and MoME on BLCA and KIRC, comparing the usual best-epoch score with a separate test set. Baselines are age + stage and mean pooling, over at least 5 splits.
 
-**Go** if rankings change consistently, or if complex models do not clearly beat age and stage. **Otherwise, rethink** the direction. Directions 1, 2 and 6 also have low-compute entry points.
+**Go** if rankings change consistently, or if complex models show no real gain over age and stage. **Otherwise, rethink** the direction. The exact rule, including what counts as unclear, is in the plan. Directions 1, 2 and 6 also have low-compute entry points.
 
 ## Using this repository
 
@@ -124,6 +124,7 @@ This is a feasibility check, not a publishable result.
 | [data/trends.csv](data/trends.csv) | Every theme share and direction count, by year and group |
 | [scripts/papers.py](scripts/papers.py) | Search tool, and the single source of all tagging rules |
 | [pilot/](pilot/) | Pilot code, results and [notes](pilot/README.md) |
+| [gonogo/](gonogo/) | Test plan, data check and expression scripts |
 | [reading_list.txt](reading_list.txt) | Eight key papers for the audit, in reading order |
 | [Low-Compute Medical Imaging Trends.pdf](Low-Compute%20Medical%20Imaging%20Trends.pdf) | Separate report on low-budget research; its costs and scores are modelled estimates |
 | [CLAUDE.md](CLAUDE.md) | Project context for AI coding assistants |

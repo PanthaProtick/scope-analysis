@@ -3,3 +3,6 @@ pilot/npz/
 
 __pycache__/
 *.pyc
+
+# Prepared gene expression; rebuilt in under a minute by gonogo/code/fetch_rna.py
+gonogo/rna_all.npz
