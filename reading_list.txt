@@ -1,0 +1,34 @@
+READING LIST: auditing how slide-based cancer survival models are evaluated
+Saved 2026-12-26. In suggested reading order; start with 1-4.
+
+1. Lost in the Folds: When Cross-Validation Is Not a Deep Ensemble for Uncertainty Estimation (MICCAI 2026)
+   https://papers.miccai.org/miccai-2026/0594-Paper2355.html
+   Why: the template for our paper's structure (check the literature, controlled test, simple fix).
+
+2. Good Rankings, Wrong Probabilities: A Calibration Audit of Multimodal Cancer Survival Models (arXiv 2026)
+   https://arxiv.org/abs/2604.04239
+   Why: the closest existing work. It audits calibration, not how the epoch is chosen.
+
+3. SurvPath: Modeling Dense Multimodal Interactions Between Biological Pathways and Histology for Survival Prediction (CVPR 2024)
+   https://arxiv.org/abs/2304.06819
+   Why: a main model and protocol that others follow. See its clinical baseline: age, sex and grade, but not stage.
+
+4. MoME: Mixture of Multimodal Experts for Cancer Survival Prediction (MICCAI 2024)
+   https://papers.miccai.org/miccai-2024/531-Paper2168.html
+   Why: says openly that the best validation epoch is the reported score.
+
+5. Multimodal Prototyping for cancer survival prediction (MMP, ICML 2024)
+   https://arxiv.org/abs/2407.00224
+   Why: splits that keep hospitals apart, and strong simple baselines.
+
+6. The impact of site-specific digital histology signatures on deep learning model accuracy and bias (Howard et al., Nature Communications 2021)
+   https://doi.org/10.1038/s41467-021-24698-1
+   Why: shows why splits should keep hospitals apart.
+
+7. On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation (Cawley and Talbot, JMLR 2010)
+   https://www.jmlr.org/papers/v11/cawley10a.html
+   Why: the theory behind selection bias.
+
+8. SurvBoard: standardized benchmarking for multi-omics cancer survival models (Briefings in Bioinformatics 2025)
+   https://pmc.ncbi.nlm.nih.gov/articles/PMC12486238/
+   Why: a standard benchmark for genomics-based survival models, without slides.

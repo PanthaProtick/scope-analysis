@@ -1,0 +1,5 @@
+# Prepared pilot features (~259 MB); built by pilot/code/prep.py
+pilot/npz/
+
+__pycache__/
+*.pyc

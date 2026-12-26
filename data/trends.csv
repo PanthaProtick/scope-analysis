@@ -1,0 +1,469 @@
+kind,name,group,measure,2024,2025,2026
+papers,papers with abstract,all,count,1136,1506,1920
+papers,papers with abstract,astar,count,280,479,758
+papers,papers with abstract,miccai,count,856,1027,1162
+papers,papers with abstract,miccai_astar_rule,count,600,717,798
+theme,Agents / agentic / tool use,all,% title or abstract,1.4,2.7,3.8
+theme,Agents / agentic / tool use,astar,% title or abstract,1.1,3.1,4.1
+theme,Agents / agentic / tool use,miccai,% title or abstract,1.5,2.4,3.6
+theme,Agents / agentic / tool use,miccai_astar_rule,% title or abstract,1.0,2.4,3.5
+theme,Agents / agentic / tool use,equal_weight,% title or abstract,1.3,2.8,3.9
+theme,Agents / agentic / tool use,all,% title only,0.2,0.9,2.6
+theme,Agents / agentic / tool use,astar,% title only,0.4,1.3,2.6
+theme,Agents / agentic / tool use,miccai,% title only,0.1,0.8,2.6
+theme,RL / GRPO reasoning,all,% title or abstract,1.0,1.6,4.2
+theme,RL / GRPO reasoning,astar,% title or abstract,0.4,2.3,5.9
+theme,RL / GRPO reasoning,miccai,% title or abstract,1.2,1.3,3.0
+theme,RL / GRPO reasoning,miccai_astar_rule,% title or abstract,1.0,1.7,3.3
+theme,RL / GRPO reasoning,equal_weight,% title or abstract,0.8,1.8,4.5
+theme,RL / GRPO reasoning,all,% title only,0.6,0.7,1.5
+theme,RL / GRPO reasoning,astar,% title only,0.0,1.3,2.5
+theme,RL / GRPO reasoning,miccai,% title only,0.8,0.5,0.8
+theme,Reasoning / chain-of-thought,all,% title or abstract,1.6,4.8,13.3
+theme,Reasoning / chain-of-thought,astar,% title or abstract,2.5,6.7,17.9
+theme,Reasoning / chain-of-thought,miccai,% title or abstract,1.3,4.0,10.2
+theme,Reasoning / chain-of-thought,miccai_astar_rule,% title or abstract,1.5,3.9,11.2
+theme,Reasoning / chain-of-thought,equal_weight,% title or abstract,1.9,5.3,14.1
+theme,Reasoning / chain-of-thought,all,% title only,0.3,1.5,4.7
+theme,Reasoning / chain-of-thought,astar,% title only,0.4,2.7,6.9
+theme,Reasoning / chain-of-thought,miccai,% title only,0.2,1.0,3.2
+theme,VLM / MLLM,all,% title or abstract,6.2,12.6,18.3
+theme,VLM / MLLM,astar,% title or abstract,9.3,20.3,25.6
+theme,VLM / MLLM,miccai,% title or abstract,5.1,9.1,13.6
+theme,VLM / MLLM,miccai_astar_rule,% title or abstract,5.7,10.6,16.8
+theme,VLM / MLLM,equal_weight,% title or abstract,7.2,14.7,19.6
+theme,VLM / MLLM,all,% title only,3.0,6.9,8.7
+theme,VLM / MLLM,astar,% title only,4.3,11.7,13.2
+theme,VLM / MLLM,miccai,% title only,2.6,4.7,5.5
+theme,Foundation models,all,% title or abstract,6.9,10.6,11.8
+theme,Foundation models,astar,% title or abstract,7.5,12.5,13.1
+theme,Foundation models,miccai,% title or abstract,6.7,9.6,11.0
+theme,Foundation models,miccai_astar_rule,% title or abstract,7.3,10.5,12.3
+theme,Foundation models,equal_weight,% title or abstract,7.1,11.1,12.0
+theme,Foundation models,all,% title only,3.0,3.8,4.0
+theme,Foundation models,astar,% title only,3.9,4.2,4.3
+theme,Foundation models,miccai,% title only,2.7,3.6,3.9
+theme,SAM / promptable,all,% title or abstract,4.8,4.4,4.4
+theme,SAM / promptable,astar,% title or abstract,4.6,4.0,3.6
+theme,SAM / promptable,miccai,% title or abstract,4.9,4.6,4.9
+theme,SAM / promptable,miccai_astar_rule,% title or abstract,5.8,5.3,6.4
+theme,SAM / promptable,equal_weight,% title or abstract,4.8,4.3,4.2
+theme,SAM / promptable,all,% title only,3.2,2.7,2.0
+theme,SAM / promptable,astar,% title only,3.6,2.7,1.7
+theme,SAM / promptable,miccai,% title only,3.0,2.6,2.1
+theme,Mamba / SSM,all,% title or abstract,1.7,4.9,3.5
+theme,Mamba / SSM,astar,% title or abstract,0.7,5.6,3.3
+theme,Mamba / SSM,miccai,% title or abstract,2.0,4.6,3.6
+theme,Mamba / SSM,miccai_astar_rule,% title or abstract,2.2,5.4,3.1
+theme,Mamba / SSM,equal_weight,% title or abstract,1.4,5.1,3.5
+theme,Mamba / SSM,all,% title only,1.1,3.4,2.4
+theme,Mamba / SSM,astar,% title only,0.0,4.2,2.1
+theme,Mamba / SSM,miccai,% title only,1.5,3.0,2.7
+theme,Diffusion / flow,all,% title or abstract,11.0,11.8,10.8
+theme,Diffusion / flow,astar,% title or abstract,7.9,10.2,10.8
+theme,Diffusion / flow,miccai,% title or abstract,12.0,12.6,10.8
+theme,Diffusion / flow,miccai_astar_rule,% title or abstract,12.8,14.1,12.2
+theme,Diffusion / flow,equal_weight,% title or abstract,9.9,11.4,10.8
+theme,Diffusion / flow,all,% title only,8.8,7.6,6.9
+theme,Diffusion / flow,astar,% title only,5.7,5.8,6.8
+theme,Diffusion / flow,miccai,% title only,9.8,8.5,7.0
+theme,World model / digital twin / longitudinal,all,% title or abstract,4.0,4.4,7.5
+theme,World model / digital twin / longitudinal,astar,% title or abstract,2.5,2.5,6.2
+theme,World model / digital twin / longitudinal,miccai,% title or abstract,4.6,5.3,8.3
+theme,World model / digital twin / longitudinal,miccai_astar_rule,% title or abstract,4.0,4.3,8.1
+theme,World model / digital twin / longitudinal,equal_weight,% title or abstract,3.5,3.9,7.3
+theme,World model / digital twin / longitudinal,all,% title only,2.4,1.9,3.7
+theme,World model / digital twin / longitudinal,astar,% title only,1.1,1.0,2.5
+theme,World model / digital twin / longitudinal,miccai,% title only,2.8,2.3,4.6
+theme,Longitudinal / progression,all,% title or abstract,3.2,3.6,5.1
+theme,Longitudinal / progression,astar,% title or abstract,1.8,1.7,3.8
+theme,Longitudinal / progression,miccai,% title or abstract,3.6,4.5,5.9
+theme,Longitudinal / progression,miccai_astar_rule,% title or abstract,3.2,3.6,5.6
+theme,Longitudinal / progression,equal_weight,% title or abstract,2.7,3.1,4.8
+theme,Longitudinal / progression,all,% title only,1.7,1.0,2.1
+theme,Longitudinal / progression,astar,% title only,0.4,0.2,1.4
+theme,Longitudinal / progression,miccai,% title only,2.1,1.4,2.7
+theme,Counterfactual,all,% title or abstract,0.8,0.7,2.2
+theme,Counterfactual,astar,% title or abstract,0.7,0.6,2.5
+theme,Counterfactual,miccai,% title or abstract,0.8,0.8,2.1
+theme,Counterfactual,miccai_astar_rule,% title or abstract,0.7,0.7,2.1
+theme,Counterfactual,equal_weight,% title or abstract,0.8,0.7,2.3
+theme,Counterfactual,all,% title only,0.5,0.6,1.0
+theme,Counterfactual,astar,% title only,0.7,0.4,0.9
+theme,Counterfactual,miccai,% title only,0.5,0.7,1.1
+theme,World model only,all,% title or abstract,0.1,0.2,0.6
+theme,World model only,astar,% title or abstract,0.0,0.4,0.9
+theme,World model only,miccai,% title or abstract,0.1,0.1,0.4
+theme,World model only,miccai_astar_rule,% title or abstract,0.2,0.0,0.6
+theme,World model only,equal_weight,% title or abstract,0.1,0.3,0.7
+theme,World model only,all,% title only,0.1,0.2,0.5
+theme,World model only,astar,% title only,0.0,0.4,0.6
+theme,World model only,miccai,% title only,0.1,0.1,0.3
+theme,Gaussian splatting / NeRF / INR,all,% title or abstract,2.8,2.4,3.4
+theme,Gaussian splatting / NeRF / INR,astar,% title or abstract,2.1,1.5,3.0
+theme,Gaussian splatting / NeRF / INR,miccai,% title or abstract,3.0,2.8,3.6
+theme,Gaussian splatting / NeRF / INR,miccai_astar_rule,% title or abstract,3.8,3.3,3.5
+theme,Gaussian splatting / NeRF / INR,equal_weight,% title or abstract,2.6,2.1,3.3
+theme,Gaussian splatting / NeRF / INR,all,% title only,1.7,1.7,1.6
+theme,Gaussian splatting / NeRF / INR,astar,% title only,1.1,0.6,1.7
+theme,Gaussian splatting / NeRF / INR,miccai,% title only,1.9,2.1,1.5
+theme,Benchmark / dataset,all,% title or abstract,8.0,11.6,12.2
+theme,Benchmark / dataset,astar,% title or abstract,11.8,16.7,17.7
+theme,Benchmark / dataset,miccai,% title or abstract,6.8,9.2,8.6
+theme,Benchmark / dataset,miccai_astar_rule,% title or abstract,7.3,9.5,9.0
+theme,Benchmark / dataset,equal_weight,% title or abstract,9.3,12.9,13.1
+theme,Benchmark / dataset,all,% title only,1.1,1.5,1.9
+theme,Benchmark / dataset,astar,% title only,2.9,3.1,3.2
+theme,Benchmark / dataset,miccai,% title only,0.6,0.7,0.9
+theme,Hallucination / grounding / evidence,all,% title or abstract,2.5,4.1,17.2
+theme,Hallucination / grounding / evidence,astar,% title or abstract,2.5,7.1,18.2
+theme,Hallucination / grounding / evidence,miccai,% title or abstract,2.5,2.7,16.5
+theme,Hallucination / grounding / evidence,miccai_astar_rule,% title or abstract,2.5,2.6,18.0
+theme,Hallucination / grounding / evidence,equal_weight,% title or abstract,2.5,4.9,17.4
+theme,Hallucination / grounding / evidence,all,% title only,0.5,0.9,3.7
+theme,Hallucination / grounding / evidence,astar,% title only,0.0,1.5,3.6
+theme,Hallucination / grounding / evidence,miccai,% title only,0.7,0.7,3.8
+theme,Uncertainty / calibration / conformal,all,% title or abstract,7.4,7.8,13.1
+theme,Uncertainty / calibration / conformal,astar,% title or abstract,5.7,7.7,9.9
+theme,Uncertainty / calibration / conformal,miccai,% title or abstract,7.9,7.8,15.2
+theme,Uncertainty / calibration / conformal,miccai_astar_rule,% title or abstract,7.8,8.2,14.7
+theme,Uncertainty / calibration / conformal,equal_weight,% title or abstract,6.8,7.8,12.6
+theme,Uncertainty / calibration / conformal,all,% title only,2.5,2.4,3.5
+theme,Uncertainty / calibration / conformal,astar,% title only,1.1,1.9,2.1
+theme,Uncertainty / calibration / conformal,miccai,% title only,2.9,2.6,4.5
+theme,Fairness / bias,all,% title or abstract,3.6,3.1,4.1
+theme,Fairness / bias,astar,% title or abstract,4.3,2.5,3.6
+theme,Fairness / bias,miccai,% title or abstract,3.4,3.4,4.5
+theme,Fairness / bias,miccai_astar_rule,% title or abstract,3.2,4.0,4.6
+theme,Fairness / bias,equal_weight,% title or abstract,3.8,3.0,4.0
+theme,Fairness / bias,all,% title only,1.2,0.7,0.4
+theme,Fairness / bias,astar,% title only,1.4,0.2,0.1
+theme,Fairness / bias,miccai,% title only,1.2,1.0,0.5
+theme,Robustness / domain shift,all,% title or abstract,9.7,9.6,12.6
+theme,Robustness / domain shift,astar,% title or abstract,8.2,9.6,11.2
+theme,Robustness / domain shift,miccai,% title or abstract,10.2,9.5,13.5
+theme,Robustness / domain shift,miccai_astar_rule,% title or abstract,11.0,9.9,15.2
+theme,Robustness / domain shift,equal_weight,% title or abstract,9.2,9.6,12.4
+theme,Robustness / domain shift,all,% title only,3.2,4.4,3.7
+theme,Robustness / domain shift,astar,% title only,3.9,4.2,3.2
+theme,Robustness / domain shift,miccai,% title only,2.9,4.6,4.1
+theme,Federated / privacy,all,% title or abstract,3.9,4.0,3.3
+theme,Federated / privacy,astar,% title or abstract,4.3,5.4,3.8
+theme,Federated / privacy,miccai,% title or abstract,3.7,3.3,2.9
+theme,Federated / privacy,miccai_astar_rule,% title or abstract,3.5,3.3,3.3
+theme,Federated / privacy,equal_weight,% title or abstract,4.0,4.4,3.4
+theme,Federated / privacy,all,% title only,2.5,1.8,1.6
+theme,Federated / privacy,astar,% title only,2.1,1.9,2.1
+theme,Federated / privacy,miccai,% title only,2.6,1.8,1.3
+theme,Continual learning,all,% title or abstract,2.0,1.5,2.4
+theme,Continual learning,astar,% title or abstract,3.2,2.5,3.7
+theme,Continual learning,miccai,% title or abstract,1.6,1.1,1.6
+theme,Continual learning,miccai_astar_rule,% title or abstract,1.8,0.8,1.9
+theme,Continual learning,equal_weight,% title or abstract,2.4,1.8,2.7
+theme,Continual learning,all,% title only,1.1,1.0,1.5
+theme,Continual learning,astar,% title only,1.1,1.7,2.5
+theme,Continual learning,miccai,% title only,1.1,0.7,0.9
+theme,Semi/weak supervision,all,% title or abstract,10.4,6.9,6.9
+theme,Semi/weak supervision,astar,% title or abstract,10.4,8.6,6.6
+theme,Semi/weak supervision,miccai,% title or abstract,10.4,6.1,7.1
+theme,Semi/weak supervision,miccai_astar_rule,% title or abstract,12.3,7.1,7.8
+theme,Semi/weak supervision,equal_weight,% title or abstract,10.4,7.3,6.9
+theme,Semi/weak supervision,all,% title only,5.0,3.9,3.5
+theme,Semi/weak supervision,astar,% title only,6.8,6.3,3.5
+theme,Semi/weak supervision,miccai,% title only,4.4,2.7,3.6
+theme,Self-supervised pretraining,all,% title or abstract,11.9,12.5,9.7
+theme,Self-supervised pretraining,astar,% title or abstract,15.4,14.6,10.2
+theme,Self-supervised pretraining,miccai,% title or abstract,10.7,11.5,9.5
+theme,Self-supervised pretraining,miccai_astar_rule,% title or abstract,11.5,12.4,10.2
+theme,Self-supervised pretraining,equal_weight,% title or abstract,13.1,13.1,9.8
+theme,Self-supervised pretraining,all,% title only,4.0,4.6,2.6
+theme,Self-supervised pretraining,astar,% title only,6.4,6.1,2.6
+theme,Self-supervised pretraining,miccai,% title only,3.3,4.0,2.7
+theme,Missing modality,all,% title or abstract,1.2,1.9,1.9
+theme,Missing modality,astar,% title or abstract,1.8,1.7,1.5
+theme,Missing modality,miccai,% title or abstract,1.1,2.0,2.2
+theme,Missing modality,miccai_astar_rule,% title or abstract,0.7,2.2,1.8
+theme,Missing modality,equal_weight,% title or abstract,1.4,1.9,1.8
+theme,Missing modality,all,% title only,0.8,1.1,1.0
+theme,Missing modality,astar,% title only,1.1,0.8,0.9
+theme,Missing modality,miccai,% title only,0.7,1.3,1.0
+theme,Interpretability / concept,all,% title or abstract,8.4,10.1,13.2
+theme,Interpretability / concept,astar,% title or abstract,7.9,9.4,11.5
+theme,Interpretability / concept,miccai,% title or abstract,8.5,10.4,14.3
+theme,Interpretability / concept,miccai_astar_rule,% title or abstract,7.5,8.4,11.3
+theme,Interpretability / concept,equal_weight,% title or abstract,8.2,9.9,12.9
+theme,Interpretability / concept,all,% title only,2.4,2.9,3.0
+theme,Interpretability / concept,astar,% title only,1.1,2.3,2.7
+theme,Interpretability / concept,miccai,% title only,2.8,3.1,3.2
+theme,Mechanistic / SAE,all,% title or abstract,0.0,0.3,0.9
+theme,Mechanistic / SAE,astar,% title or abstract,0.0,0.4,0.7
+theme,Mechanistic / SAE,miccai,% title or abstract,0.0,0.2,1.0
+theme,Mechanistic / SAE,miccai_astar_rule,% title or abstract,0.0,0.3,0.9
+theme,Mechanistic / SAE,equal_weight,% title or abstract,0.0,0.3,0.8
+theme,Mechanistic / SAE,all,% title only,0.0,0.0,0.1
+theme,Mechanistic / SAE,astar,% title only,0.0,0.0,0.1
+theme,Mechanistic / SAE,miccai,% title only,0.0,0.0,0.1
+theme,Efficiency / token compression,all,% title or abstract,6.5,8.2,13.9
+theme,Efficiency / token compression,astar,% title or abstract,8.9,9.8,14.0
+theme,Efficiency / token compression,miccai,% title or abstract,5.7,7.5,13.8
+theme,Efficiency / token compression,miccai_astar_rule,% title or abstract,5.8,7.9,14.9
+theme,Efficiency / token compression,equal_weight,% title or abstract,7.3,8.7,13.9
+theme,Efficiency / token compression,all,% title only,0.8,1.0,1.0
+theme,Efficiency / token compression,astar,% title only,0.7,1.0,0.7
+theme,Efficiency / token compression,miccai,% title only,0.8,1.0,1.1
+theme,Knowledge distillation,all,% title or abstract,2.9,3.9,4.5
+theme,Knowledge distillation,astar,% title or abstract,2.9,3.1,5.0
+theme,Knowledge distillation,miccai,% title or abstract,2.9,4.3,4.1
+theme,Knowledge distillation,miccai_astar_rule,% title or abstract,3.2,5.0,4.3
+theme,Knowledge distillation,equal_weight,% title or abstract,2.9,3.7,4.6
+theme,Knowledge distillation,all,% title only,1.1,2.2,2.2
+theme,Knowledge distillation,astar,% title only,0.4,1.3,2.1
+theme,Knowledge distillation,miccai,% title only,1.4,2.6,2.2
+theme,RAG / retrieval,all,% title or abstract,0.3,0.9,1.8
+theme,RAG / retrieval,astar,% title or abstract,0.7,1.0,1.3
+theme,RAG / retrieval,miccai,% title or abstract,0.1,0.8,2.1
+theme,RAG / retrieval,miccai_astar_rule,% title or abstract,0.0,0.7,2.0
+theme,RAG / retrieval,equal_weight,% title or abstract,0.4,0.9,1.7
+theme,RAG / retrieval,all,% title only,0.0,0.3,1.0
+theme,RAG / retrieval,astar,% title only,0.0,0.6,0.7
+theme,RAG / retrieval,miccai,% title only,0.0,0.2,1.1
+theme,Causal,all,% title or abstract,1.7,1.2,2.8
+theme,Causal,astar,% title or abstract,1.4,1.3,3.4
+theme,Causal,miccai,% title or abstract,1.8,1.2,2.4
+theme,Causal,miccai_astar_rule,% title or abstract,1.2,0.8,2.4
+theme,Causal,equal_weight,% title or abstract,1.6,1.2,2.9
+theme,Causal,all,% title only,0.8,0.8,1.2
+theme,Causal,astar,% title only,0.7,0.6,1.2
+theme,Causal,miccai,% title only,0.8,0.9,1.1
+theme,Synthetic data / generation,all,% title or abstract,8.3,9.9,11.4
+theme,Synthetic data / generation,astar,% title or abstract,5.0,7.5,11.3
+theme,Synthetic data / generation,miccai,% title or abstract,9.3,11.0,11.4
+theme,Synthetic data / generation,miccai_astar_rule,% title or abstract,10.3,11.9,13.0
+theme,Synthetic data / generation,equal_weight,% title or abstract,7.2,9.3,11.4
+theme,Synthetic data / generation,all,% title only,2.8,3.8,3.1
+theme,Synthetic data / generation,astar,% title only,1.8,2.7,1.5
+theme,Synthetic data / generation,miccai,% title only,3.2,4.3,4.3
+theme,Unified understanding+generation,all,% title or abstract,0.0,0.1,0.2
+theme,Unified understanding+generation,astar,% title or abstract,0.0,0.2,0.4
+theme,Unified understanding+generation,miccai,% title or abstract,0.0,0.0,0.1
+theme,Unified understanding+generation,miccai_astar_rule,% title or abstract,0.0,0.0,0.1
+theme,Unified understanding+generation,equal_weight,% title or abstract,0.0,0.1,0.2
+theme,Unified understanding+generation,all,% title only,0.0,0.1,0.1
+theme,Unified understanding+generation,astar,% title only,0.0,0.2,0.1
+theme,Unified understanding+generation,miccai,% title only,0.0,0.0,0.0
+theme,Eye-gaze / human-AI collab,all,% title or abstract,1.5,0.7,1.3
+theme,Eye-gaze / human-AI collab,astar,% title or abstract,1.8,0.4,1.1
+theme,Eye-gaze / human-AI collab,miccai,% title or abstract,1.4,0.9,1.5
+theme,Eye-gaze / human-AI collab,miccai_astar_rule,% title or abstract,1.3,0.8,0.9
+theme,Eye-gaze / human-AI collab,equal_weight,% title or abstract,1.6,0.6,1.3
+theme,Eye-gaze / human-AI collab,all,% title only,0.9,0.3,0.4
+theme,Eye-gaze / human-AI collab,astar,% title only,0.7,0.0,0.1
+theme,Eye-gaze / human-AI collab,miccai,% title only,0.9,0.4,0.6
+theme,T: segmentation,all,% title or abstract,33.3,31.9,29.8
+theme,T: segmentation,astar,% title or abstract,33.6,34.4,29.8
+theme,T: segmentation,miccai,% title or abstract,33.2,30.7,29.9
+theme,T: segmentation,miccai_astar_rule,% title or abstract,36.3,36.0,34.6
+theme,T: segmentation,equal_weight,% title or abstract,33.4,32.6,29.8
+theme,T: segmentation,all,% title only,23.6,22.2,20.1
+theme,T: segmentation,astar,% title only,24.3,25.9,20.2
+theme,T: segmentation,miccai,% title only,23.4,20.5,20.0
+theme,T: report generation,all,% title or abstract,3.8,4.4,7.0
+theme,T: report generation,astar,% title or abstract,8.9,6.5,9.5
+theme,T: report generation,miccai,% title or abstract,2.1,3.4,5.4
+theme,T: report generation,miccai_astar_rule,% title or abstract,2.8,4.2,7.1
+theme,T: report generation,equal_weight,% title or abstract,5.5,4.9,7.5
+theme,T: report generation,all,% title only,1.9,2.4,4.0
+theme,T: report generation,astar,% title only,4.3,3.1,5.9
+theme,T: report generation,miccai,% title only,1.2,2.0,2.7
+theme,T: reconstruction (MRI/CT),all,% title or abstract,4.4,4.6,4.5
+theme,T: reconstruction (MRI/CT),astar,% title or abstract,6.4,6.3,5.9
+theme,T: reconstruction (MRI/CT),miccai,% title or abstract,3.7,3.9,3.5
+theme,T: reconstruction (MRI/CT),miccai_astar_rule,% title or abstract,4.3,5.0,3.9
+theme,T: reconstruction (MRI/CT),equal_weight,% title or abstract,5.1,5.1,4.7
+theme,T: reconstruction (MRI/CT),all,% title only,2.1,2.8,2.2
+theme,T: reconstruction (MRI/CT),astar,% title only,3.6,3.3,3.0
+theme,T: reconstruction (MRI/CT),miccai,% title only,1.6,2.5,1.6
+theme,T: registration,all,% title or abstract,4.6,4.2,3.3
+theme,T: registration,astar,% title or abstract,4.6,2.1,2.0
+theme,T: registration,miccai,% title or abstract,4.6,5.3,4.1
+theme,T: registration,miccai_astar_rule,% title or abstract,4.3,5.0,3.9
+theme,T: registration,equal_weight,% title or abstract,4.6,3.7,3.1
+theme,T: registration,all,% title only,2.9,2.1,1.7
+theme,T: registration,astar,% title only,3.9,1.3,1.1
+theme,T: registration,miccai,% title only,2.6,2.5,2.1
+theme,T: classification/diagnosis,all,% title or abstract,33.3,34.5,28.1
+theme,T: classification/diagnosis,astar,% title or abstract,37.9,33.8,27.8
+theme,T: classification/diagnosis,miccai,% title or abstract,31.8,34.8,28.3
+theme,T: classification/diagnosis,miccai_astar_rule,% title or abstract,33.5,35.6,29.1
+theme,T: classification/diagnosis,equal_weight,% title or abstract,34.8,34.3,28.1
+theme,T: classification/diagnosis,all,% title only,11.4,10.4,8.8
+theme,T: classification/diagnosis,astar,% title only,12.9,10.2,7.0
+theme,T: classification/diagnosis,miccai,% title only,11.0,10.5,10.0
+theme,T: survival/prognosis,all,% title or abstract,5.6,5.0,4.4
+theme,T: survival/prognosis,astar,% title or abstract,5.4,6.1,4.2
+theme,T: survival/prognosis,miccai,% title or abstract,5.7,4.6,4.5
+theme,T: survival/prognosis,miccai_astar_rule,% title or abstract,5.3,5.0,4.4
+theme,T: survival/prognosis,equal_weight,% title or abstract,5.5,5.3,4.3
+theme,T: survival/prognosis,all,% title only,1.9,2.1,2.5
+theme,T: survival/prognosis,astar,% title only,2.1,2.7,2.5
+theme,T: survival/prognosis,miccai,% title only,1.9,1.8,2.5
+theme,T: detection/localisation,all,% title or abstract,7.0,7.5,9.3
+theme,T: detection/localisation,astar,% title or abstract,6.8,7.5,9.9
+theme,T: detection/localisation,miccai,% title or abstract,7.1,7.5,9.0
+theme,T: detection/localisation,miccai_astar_rule,% title or abstract,7.3,8.9,10.2
+theme,T: detection/localisation,equal_weight,% title or abstract,7.0,7.5,9.4
+theme,T: detection/localisation,all,% title only,2.6,2.7,1.7
+theme,T: detection/localisation,astar,% title only,1.8,2.7,0.9
+theme,T: detection/localisation,miccai,% title only,2.8,2.7,2.2
+theme,T: image translation/synthesis,all,% title or abstract,2.9,3.3,2.7
+theme,T: image translation/synthesis,astar,% title or abstract,1.4,4.2,2.4
+theme,T: image translation/synthesis,miccai,% title or abstract,3.4,2.9,2.8
+theme,T: image translation/synthesis,miccai_astar_rule,% title or abstract,4.0,3.8,3.9
+theme,T: image translation/synthesis,equal_weight,% title or abstract,2.4,3.5,2.6
+theme,T: image translation/synthesis,all,% title only,1.7,2.1,1.3
+theme,T: image translation/synthesis,astar,% title only,0.7,2.5,1.4
+theme,T: image translation/synthesis,miccai,% title only,2.0,1.9,1.3
+theme,M: pathology/WSI,all,% title or abstract,11.5,10.3,11.1
+theme,M: pathology/WSI,astar,% title or abstract,20.0,17.5,14.9
+theme,M: pathology/WSI,miccai,% title or abstract,8.8,6.9,8.7
+theme,M: pathology/WSI,miccai_astar_rule,% title or abstract,11.7,8.5,11.2
+theme,M: pathology/WSI,equal_weight,% title or abstract,14.4,12.2,11.8
+theme,M: pathology/WSI,all,% title only,7.9,6.2,6.5
+theme,M: pathology/WSI,astar,% title only,15.7,12.7,9.6
+theme,M: pathology/WSI,miccai,% title only,5.4,3.2,4.4
+theme,M: CT,all,% title or abstract,12.4,14.5,14.4
+theme,M: CT,astar,% title or abstract,12.5,12.5,14.5
+theme,M: CT,miccai,% title or abstract,12.4,15.5,14.4
+theme,M: CT,miccai_astar_rule,% title or abstract,14.5,17.6,17.2
+theme,M: CT,equal_weight,% title or abstract,12.4,14.0,14.4
+theme,M: CT,all,% title only,4.4,4.8,5.9
+theme,M: CT,astar,% title only,3.6,4.0,5.9
+theme,M: CT,miccai,% title only,4.7,5.3,5.9
+theme,M: MRI,all,% title or abstract,16.4,18.2,16.3
+theme,M: MRI,astar,% title or abstract,12.5,12.3,14.2
+theme,M: MRI,miccai,% title or abstract,17.6,20.9,17.6
+theme,M: MRI,miccai_astar_rule,% title or abstract,20.0,21.2,20.3
+theme,M: MRI,equal_weight,% title or abstract,15.1,16.6,15.9
+theme,M: MRI,all,% title only,7.5,6.4,7.2
+theme,M: MRI,astar,% title only,6.4,5.0,6.0
+theme,M: MRI,miccai,% title only,7.8,7.0,8.0
+theme,M: X-ray,all,% title or abstract,8.9,8.6,7.9
+theme,M: X-ray,astar,% title or abstract,14.3,11.7,10.9
+theme,M: X-ray,miccai,% title or abstract,7.1,7.2,5.9
+theme,M: X-ray,miccai_astar_rule,% title or abstract,7.2,8.8,7.5
+theme,M: X-ray,equal_weight,% title or abstract,10.7,9.4,8.4
+theme,M: X-ray,all,% title only,3.0,3.7,3.2
+theme,M: X-ray,astar,% title only,5.7,5.2,4.1
+theme,M: X-ray,miccai,% title only,2.1,2.9,2.6
+theme,M: ultrasound,all,% title or abstract,6.4,6.0,7.7
+theme,M: ultrasound,astar,% title or abstract,4.3,5.2,5.3
+theme,M: ultrasound,miccai,% title or abstract,7.1,6.3,9.3
+theme,M: ultrasound,miccai_astar_rule,% title or abstract,9.7,8.5,11.9
+theme,M: ultrasound,equal_weight,% title or abstract,5.7,5.8,7.3
+theme,M: ultrasound,all,% title only,5.1,4.3,5.5
+theme,M: ultrasound,astar,% title only,2.9,3.1,3.9
+theme,M: ultrasound,miccai,% title only,5.8,4.9,6.5
+theme,M: surgical/endoscopy,all,% title or abstract,9.2,10.2,9.5
+theme,M: surgical/endoscopy,astar,% title or abstract,6.4,7.7,7.0
+theme,M: surgical/endoscopy,miccai,% title or abstract,10.0,11.4,11.2
+theme,M: surgical/endoscopy,miccai_astar_rule,% title or abstract,11.2,13.1,12.7
+theme,M: surgical/endoscopy,equal_weight,% title or abstract,8.2,9.6,9.1
+theme,M: surgical/endoscopy,all,% title only,5.7,6.2,6.0
+theme,M: surgical/endoscopy,astar,% title only,5.4,4.8,4.9
+theme,M: surgical/endoscopy,miccai,% title only,5.8,6.9,6.8
+theme,M: retina/OCT,all,% title or abstract,4.4,4.8,4.0
+theme,M: retina/OCT,astar,% title or abstract,2.5,5.0,3.8
+theme,M: retina/OCT,miccai,% title or abstract,5.0,4.7,4.0
+theme,M: retina/OCT,miccai_astar_rule,% title or abstract,5.2,5.0,4.5
+theme,M: retina/OCT,equal_weight,% title or abstract,3.8,4.8,3.9
+theme,M: retina/OCT,all,% title only,2.3,2.9,2.0
+theme,M: retina/OCT,astar,% title only,1.1,2.7,2.0
+theme,M: retina/OCT,miccai,% title only,2.7,2.9,2.1
+theme,M: skin,all,% title or abstract,4.1,4.0,4.6
+theme,M: skin,astar,% title or abstract,3.6,3.3,5.0
+theme,M: skin,miccai,% title or abstract,4.3,4.3,4.3
+theme,M: skin,miccai_astar_rule,% title or abstract,5.5,4.3,4.5
+theme,M: skin,equal_weight,% title or abstract,3.9,3.8,4.7
+theme,M: skin,all,% title only,2.0,0.9,1.1
+theme,M: skin,astar,% title only,0.7,1.7,0.9
+theme,M: skin,miccai,% title only,2.5,0.6,1.3
+theme,M: PET,all,% title or abstract,2.0,3.2,2.3
+theme,M: PET,astar,% title or abstract,1.1,1.7,2.2
+theme,M: PET,miccai,% title or abstract,2.3,3.9,2.3
+theme,M: PET,miccai_astar_rule,% title or abstract,3.0,4.6,3.4
+theme,M: PET,equal_weight,% title or abstract,1.7,2.8,2.3
+theme,M: PET,all,% title only,1.1,1.9,1.5
+theme,M: PET,astar,% title only,0.4,1.0,1.4
+theme,M: PET,miccai,% title only,1.3,2.2,1.6
+theme,M: spatial omics,all,% title or abstract,2.2,3.0,3.9
+theme,M: spatial omics,astar,% title or abstract,2.5,3.3,5.7
+theme,M: spatial omics,miccai,% title or abstract,2.1,2.8,2.7
+theme,M: spatial omics,miccai_astar_rule,% title or abstract,1.5,2.5,1.9
+theme,M: spatial omics,equal_weight,% title or abstract,2.3,3.1,4.2
+theme,M: spatial omics,all,% title only,1.0,1.8,2.1
+theme,M: spatial omics,astar,% title only,1.1,1.9,3.2
+theme,M: spatial omics,miccai,% title only,0.9,1.8,1.4
+theme,M: 3D volumetric,all,% title or abstract,18.2,17.2,21.8
+theme,M: 3D volumetric,astar,% title or abstract,17.9,17.5,19.5
+theme,M: 3D volumetric,miccai,% title or abstract,18.3,17.0,23.2
+theme,M: 3D volumetric,miccai_astar_rule,% title or abstract,18.0,18.7,24.7
+theme,M: 3D volumetric,equal_weight,% title or abstract,18.1,17.3,21.4
+theme,M: 3D volumetric,all,% title only,7.6,7.0,10.1
+theme,M: 3D volumetric,astar,% title only,7.9,9.2,10.1
+theme,M: 3D volumetric,miccai,% title only,7.5,6.0,10.1
+direction,Image-grounded reasoning in VLMs,all,count,2,20,119
+direction,Image-grounded reasoning in VLMs,astar,count,0,12,65
+direction,Image-grounded reasoning in VLMs,miccai,count,2,8,54
+direction,Image-grounded reasoning in VLMs,miccai_astar_rule,count,2,6,42
+direction,Abstention / conformal / risk control,all,count,4,5,14
+direction,Abstention / conformal / risk control,astar,count,0,0,8
+direction,Abstention / conformal / risk control,miccai,count,4,5,6
+direction,Abstention / conformal / risk control,miccai_astar_rule,count,3,3,4
+direction,Longitudinal / progression / world models,all,count,26,31,66
+direction,Longitudinal / progression / world models,astar,count,2,6,21
+direction,Longitudinal / progression / world models,miccai,count,24,25,45
+direction,Longitudinal / progression / world models,miccai_astar_rule,count,13,10,35
+direction,3D foundation / pretraining,all,count,28,38,64
+direction,3D foundation / pretraining,astar,count,7,18,24
+direction,3D foundation / pretraining,miccai,count,21,20,40
+direction,3D foundation / pretraining,miccai_astar_rule,count,15,15,30
+direction,Test-time / source-free adaptation,all,count,8,19,30
+direction,Test-time / source-free adaptation,astar,count,2,8,10
+direction,Test-time / source-free adaptation,miccai,count,6,11,20
+direction,Test-time / source-free adaptation,miccai_astar_rule,count,6,9,14
+direction,Agents,all,count,0,13,47
+direction,Agents,astar,count,0,3,24
+direction,Agents,miccai,count,0,10,23
+direction,Agents,miccai_astar_rule,count,0,5,14
+direction,Fairness / subgroups,all,count,17,15,16
+direction,Fairness / subgroups,astar,count,5,4,6
+direction,Fairness / subgroups,miccai,count,12,11,10
+direction,Fairness / subgroups,miccai_astar_rule,count,8,8,10
+direction,Mechanistic interpretability (incl. SAE),all,count,0,3,4
+direction,Mechanistic interpretability (incl. SAE),astar,count,0,1,2
+direction,Mechanistic interpretability (incl. SAE),miccai,count,0,2,2
+direction,Mechanistic interpretability (incl. SAE),miccai_astar_rule,count,0,2,2
+direction,Model editing / unlearning,all,count,1,2,3
+direction,Model editing / unlearning,astar,count,0,0,3
+direction,Model editing / unlearning,miccai,count,1,2,0
+direction,Model editing / unlearning,miccai_astar_rule,count,1,0,0
+direction,Pathology + omics,all,count,15,25,43
+direction,Pathology + omics,astar,count,7,13,30
+direction,Pathology + omics,miccai,count,8,12,13
+direction,Pathology + omics,miccai_astar_rule,count,6,8,6
+direction,Gaussian / implicit reconstruction,all,count,25,35,48
+direction,Gaussian / implicit reconstruction,astar,count,5,8,19
+direction,Gaussian / implicit reconstruction,miccai,count,20,27,29
+direction,Gaussian / implicit reconstruction,miccai_astar_rule,count,18,22,20
+direction,Embodied / robotic action,all,count,2,5,9
+direction,Embodied / robotic action,astar,count,0,2,3
+direction,Embodied / robotic action,miccai,count,2,3,6
+direction,Embodied / robotic action,miccai_astar_rule,count,2,0,6
+direction,Clinical validation (reader/prospective),all,count,15,15,37
+direction,Clinical validation (reader/prospective),astar,count,5,4,10
+direction,Clinical validation (reader/prospective),miccai,count,10,11,27
+direction,Clinical validation (reader/prospective),miccai_astar_rule,count,7,10,17
+direction,Registration,all,count,41,43,44
+direction,Registration,astar,count,11,7,10
+direction,Registration,miccai,count,30,36,34
+direction,Registration,miccai_astar_rule,count,19,25,22

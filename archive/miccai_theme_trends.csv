@@ -1,0 +1,66 @@
+kind,theme,miccai_2024,miccai_2025,miccai_2026,miccai_title_2024,miccai_title_2025,miccai_title_2026,astar_2024,astar_2025,astar_2026,unit,regex
+theme,Agents / agentic / tool use,1.5,2.4,3.6,0.1,0.8,2.6,1.1,3.1,4.1,% of papers,\bagent(s|ic)?\b|tool[- ](use|using|calling|augmented)|multi-agent
+theme,RL / GRPO reasoning,1.2,1.3,3.0,0.8,0.5,0.8,0.4,2.3,5.9,% of papers,reinforcement learning|\bGRPO\b|\bRLHF|\bDPO\b|reward model|preference optimi
+theme,Reasoning / chain-of-thought,1.3,4.0,10.2,0.2,1.0,3.2,2.5,6.7,17.9,% of papers,chain[- ]of[- ]thought|\bCoT\b|\breasoning\b
+theme,VLM / MLLM,5.1,9.1,13.6,2.6,4.7,5.5,9.3,20.3,25.6,% of papers,vision[- ]language|\bVLMs?\b|\bMLLMs?\b|\bLVLMs?\b|multimodal (large )?language|multi-modal large language|\bVQA\b|visual question
+theme,Foundation models,6.7,9.6,11.0,2.7,3.6,3.9,7.5,12.5,13.1,% of papers,foundation(al)? model
+theme,SAM / promptable,4.9,4.6,4.9,3.0,2.6,2.2,4.6,4.0,3.6,% of papers,segment anything|\bSAM[- ]?[23]?\b|promptable|MedSAM
+theme,Mamba / SSM,2.0,4.6,3.6,1.5,3.0,2.6,0.7,5.6,3.3,% of papers,mamba|state[- ]space
+theme,Diffusion / flow,12.0,12.6,10.8,9.8,8.5,6.9,7.9,10.2,10.8,% of papers,diffusion model|diffusion-based|denoising diffusion|latent diffusion|flow matching|rectified flow|\bdiffusion\b(?! mri|-weighted| tensor)
+theme,World model / digital twin / longitudinal,4.6,5.3,8.3,2.8,2.3,4.6,2.5,2.5,6.2,% of papers,world model|digital twin|longitudinal|disease progression|temporal progression|counterfactual
+theme,Longitudinal / progression,3.6,4.5,5.9,2.1,1.4,2.7,1.8,1.7,3.8,% of papers,longitudinal|(disease|temporal) (progress|evol)|prior (study|exam|report)|follow-up scan
+theme,Counterfactual,0.8,0.8,2.1,0.5,0.7,1.1,0.7,0.6,2.5,% of papers,counterfactual
+theme,World model only,0.1,0.1,0.4,0.1,0.1,0.3,0.0,0.4,0.9,% of papers,world[- ](state )?model
+theme,Gaussian splatting / NeRF / INR,3.0,2.8,3.6,1.9,2.1,1.5,2.1,1.5,3.0,% of papers,gaussian splat|radiance field|\bNeRF|implicit neural|3DGS|neural representation
+theme,Benchmark / dataset,6.8,9.2,8.6,0.6,0.7,0.9,11.8,16.7,17.7,% of papers,"\bbenchmark(?!s? (dataset )?(show|demonstrat))\w* (for|to|that|cover|compris|dataset|suite)|new (dataset|benchmark)|introduce \w+,? (a|the first) [^.]{0,60}(dataset|benchmark)|large-scale [^.]{0,40}(dataset|benchmark)"
+theme,Hallucination / grounding / evidence,2.5,2.7,16.5,0.7,0.7,3.7,2.5,7.1,18.2,% of papers,hallucinat|grounded|grounding|evidence-based|faithful
+theme,Uncertainty / calibration / conformal,7.9,7.8,15.2,2.9,2.6,4.5,5.7,7.7,9.9,% of papers,uncertaint|calibrat|conformal
+theme,Fairness / bias,3.4,3.4,4.5,1.2,1.0,0.5,4.3,2.5,3.6,% of papers,fairness|demographic|spurious|shortcut
+theme,Robustness / domain shift,10.2,9.5,13.5,2.9,4.6,4.1,8.2,9.6,11.2,% of papers,domain (generali|adapt|shift)|distribution shift|out-of-distribution|test-time adapt|cross-domain|cross-center|multi-center
+theme,Federated / privacy,3.7,3.3,2.9,2.6,1.8,1.3,4.3,5.4,3.8,% of papers,federated|privacy|unlearning
+theme,Continual learning,1.6,1.1,1.6,1.1,0.7,0.9,3.2,2.5,3.7,% of papers,continual|incremental learning|class[- ]incremental|catastrophic forgetting|lifelong
+theme,Semi/weak supervision,10.4,6.1,7.1,4.4,2.7,3.6,10.4,8.6,6.6,% of papers,semi-supervised|weakly[- ]supervised|label-efficient|pseudo[- ]label|scribble
+theme,Self-supervised pretraining,10.7,11.5,9.5,3.3,4.0,2.7,15.4,14.6,10.2,% of papers,self-supervised|masked (image|auto)|contrastive (learning|pre)
+theme,Missing modality,1.1,2.0,2.2,0.7,1.3,1.0,1.8,1.7,1.5,% of papers,(missing|incomplete)[- ](modalit|imaging|sequence)|modality[- ]missing|incomplete multi
+theme,Interpretability / concept,8.5,10.4,14.3,2.8,3.1,3.2,7.9,9.4,11.5,% of papers,interpretab|explainab|concept bottleneck
+theme,Mechanistic / SAE,0.0,0.2,1.0,0.0,0.0,0.1,0.0,0.4,0.7,% of papers,sparse autoencoder|mechanistic
+theme,Efficiency / token compression,5.7,7.5,13.8,0.8,1.0,1.1,8.9,9.8,14.0,% of papers,token (compress|prun|reduc|merg)|lightweight|parameter-efficient|\bLoRA\b|computational(ly)? (cost|effic)
+theme,Knowledge distillation,2.9,4.3,4.1,1.4,2.6,2.2,2.9,3.1,5.0,% of papers,distillation
+theme,RAG / retrieval,0.1,0.8,2.1,0.0,0.2,1.1,0.7,1.0,1.3,% of papers,retrieval[- ]augmented|\bRAG\b
+theme,Causal,1.8,1.2,2.4,0.8,0.9,1.1,1.4,1.3,3.4,% of papers,\bcausal
+theme,Synthetic data / generation,9.3,11.0,11.4,3.2,4.3,4.2,5.0,7.5,11.3,% of papers,synthetic (data|image|ct|mri|scan|medical|tumou?r|lesion)|image synthesis|data synthesis|\bsynthesi[sz]
+theme,Unified understanding+generation,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.2,0.4,% of papers,"unif\w+ [^.]{0,60}(understanding|comprehension) and generation|understanding and generation"
+theme,Eye-gaze / human-AI collab,1.4,0.9,1.5,0.9,0.4,0.6,1.8,0.4,1.1,% of papers,eye[- ]?(gaze|track)|\bgaze\b|human-ai|clinician-in-the-loop|human-in-the-loop
+theme,T: segmentation,33.2,30.7,29.9,23.4,20.5,20.1,33.6,34.4,29.8,% of papers,segmentation
+theme,T: report generation,2.1,3.4,5.4,1.2,2.0,2.7,8.9,6.5,9.5,% of papers,report generation|radiology report|report[- ]writing
+theme,T: reconstruction (MRI/CT),3.7,3.9,3.5,1.6,2.5,1.6,6.4,6.3,5.9,% of papers,(MRI?|CT|CBCT|PET|tomograph\w*|image|sparse-view|undersampled) reconstruction|k-space|inverse problem
+theme,T: registration,4.6,5.3,4.1,2.6,2.5,2.1,4.6,2.1,2.0,% of papers,\bregistration\b
+theme,T: classification/diagnosis,31.8,34.8,28.3,11.0,10.5,10.0,37.9,33.8,27.8,% of papers,classification|diagnosis
+theme,T: survival/prognosis,5.7,4.6,4.5,1.9,1.8,2.5,5.4,6.1,4.2,% of papers,survival|prognos
+theme,T: detection/localisation,7.1,7.5,9.0,2.8,2.7,2.2,6.8,7.5,9.9,% of papers,(lesion|object|anomaly|nodule|polyp|tumou?r|disease) detection|localization
+theme,T: image translation/synthesis,3.4,2.9,2.8,2.0,1.9,1.3,1.4,4.2,2.4,% of papers,image translation|modality translation|virtual stain|cross-modality synth|stain transfer|image synthesis
+theme,M: pathology/WSI,8.8,6.9,8.7,5.4,3.2,4.4,20.0,17.5,14.9,% of papers,histopath|whole[- ]slide|\bWSIs?\b|computational pathology|digital pathology|gigapixel|histolog
+theme,M: CT,12.4,15.5,14.4,4.7,5.3,5.9,12.5,12.5,14.5,% of papers,\bCT\b|computed tomography|CBCT
+theme,M: MRI,17.6,20.9,17.6,7.8,7.0,8.0,12.5,12.3,14.2,% of papers,\bMRIs?\b|magnetic resonance|\bMR imag
+theme,M: X-ray,7.1,7.2,5.9,2.1,2.9,2.6,14.3,11.7,10.9,% of papers,x-?ray|\bCXR|radiograph
+theme,M: ultrasound,7.1,6.3,9.3,5.8,4.9,6.5,4.3,5.2,5.3,% of papers,ultraso|echocardi
+theme,M: surgical/endoscopy,10.0,11.4,11.2,5.8,6.9,6.7,6.4,7.7,7.0,% of papers,surgical|endoscop|laparosc|colonosc|polyp
+theme,M: retina/OCT,5.0,4.7,4.0,2.7,2.9,2.1,2.5,5.0,3.8,% of papers,fundus|retina|\bOCTA?\b|ophthalm
+theme,M: skin,4.3,4.3,4.3,2.5,0.6,1.3,3.6,3.3,5.0,% of papers,dermat|dermosc|skin
+theme,M: PET,2.3,3.9,2.3,1.3,2.2,1.6,1.1,1.7,2.2,% of papers,\bPET\b
+theme,M: spatial omics,2.1,2.8,2.7,0.9,1.8,1.4,2.5,3.3,5.7,% of papers,spatial transcriptom|gene expression|omics|genomic
+theme,M: 3D volumetric,18.3,17.0,23.2,7.5,6.0,10.2,17.9,17.5,19.5,% of papers,\b3D\b|volumetric
+direction,Image-grounded reasoning in VLMs,2,8,54,,,,0,12,65,papers (term in title or 2+ times in abstract),\bgrounded\b|\bgrounding\b|hallucinat\w*|visual evidence|\bfaithful\w*|visual(ly)? reasoning|modality collapse AND vision[- ]language|\bVLMs?\b|MLLM|LVLM|language model|\bLLMs?\b
+direction,Abstention / conformal / risk control,4,5,6,,,,0,0,8,papers (term in title or 2+ times in abstract),\bconformal\b(?! (tumou?r|radi|dose|irradi))|\brisk[- ]control\w*|\babst(ain\w*|ention)\b|\bselective (prediction|answer\w*|classification|deferral|referral)|\bto defer\b|\bdefer(s|ral|red)?\b|reject option|\brefusals?\b
+direction,Longitudinal / progression / world models,24,25,45,,,,2,6,21,papers (term in title or 2+ times in abstract),\blongitudinal(ly)?\b(?! (strain|axis|view|plane))|disease (progression|evolution|trajector\w+)|progression (model\w*|predict\w*|forecast\w*)|\bprior (stud(y|ies)|exams?|reports?|scans?)\b|follow-up (scan|exam|imag)\w*|world models?
+direction,3D foundation / pretraining,21,20,40,,,,7,18,24,papers (term in title or 2+ times in abstract),foundation models?|self-supervised|\bpre-?train\w* AND \b3D\b|volumetric
+direction,Test-time / source-free adaptation,6,11,20,,,,2,8,10,papers (term in title or 2+ times in abstract),test[- ]time (adapt\w*|train\w*)|\bTTA\b|source-free
+direction,Agents,0,10,23,,,,0,3,24,papers (term in title or 2+ times in abstract),\bagentic\b|multi-agent|(?<!contrast )(?<!therapeutic )\bagents?\b|tool[- ](use|using|calling|augmented) AND vision[- ]language|\bVLMs?\b|MLLM|LVLM|language model|\bLLMs?\b|agentic
+direction,Fairness / subgroups,12,11,10,,,,5,4,6,papers (term in title or 2+ times in abstract),\b(un)?fair(ness|er)?\b|demographic (bias\w*|dispar\w*|parity|gap)|\bsubgroup (performance|fairness|dispar\w*|gap|robust\w*|bias|analysis|discover\w*)|hidden (subgroup|stratif)\w*|worst-(group|case subgroup)|(sensitive|protected) (attribute|subgroup)s? AND fairness|demographic|subgroup|sensitive attribute|worst-group|stratif|skin tone
+direction,Mechanistic interpretability (incl. SAE),0,2,2,,,,0,1,2,papers (term in title or 2+ times in abstract),sparse auto-?encoders?|mechanistic intervention\w*|activation patching|dictionary learning AND interpretab|explain|concept
+direction,Model editing / unlearning,1,2,0,,,,0,0,3,papers (term in title or 2+ times in abstract),model editing|knowledge editing|\bunlearning\b
+direction,Pathology + omics,8,12,13,,,,7,13,30,papers (term in title or 2+ times in abstract),spatial transcriptom\w*|gene expression|\b(gen|transcript|prote|multi-?)omics?\b|\bomics\b|\bgenomics?\b AND histolog|histopath|whole[- ]slide|\bWSIs?\b|patholog|H&E
+direction,Gaussian / implicit reconstruction,20,27,29,,,,5,8,19,papers (term in title or 2+ times in abstract),gaussian (splat\w*|primitiv\w*)|implicit neural|\bINRs?\b|\b[34]DGS\b|neural (attenuation|radiance) fields?
+direction,Embodied / robotic action,2,3,6,,,,0,2,3,papers (term in title or 2+ times in abstract),vision[-– ]language[-– ]action|\b\w*VLA\b|\bembodied\b|probe guidance|robotic (ultrasound|scan\w*|colonoscop\w*|manipulation)|autonomous (\w+ )?(scan\w*|navigation|robot\w*)|robot (polic|control)\w* AND robot|probe|surg|autonom
+direction,Clinical validation (reader/prospective),10,11,27,,,,5,4,10,papers (term in title or 2+ times in abstract),"reader stud(?:y|ies)|prospective(?:ly)? (?:\w+ ){0,3}(?:stud|validat|evaluat|cohort|collected data|enrol|clinical)\w*|(?:blinded|expert|radiologist|clinician|pathologist|cardiologist|surgeon|physician|sonographer)s?['’]?(?: \w+){0,3} (?:evaluations?|assessments?|ratings?|user study|study|preference|rated|evaluated|preferred|assessed)\b|user study|turing test"
+direction,Registration,30,36,34,,,,11,7,10,papers (term in title or 2+ times in abstract),\bregistration\b
