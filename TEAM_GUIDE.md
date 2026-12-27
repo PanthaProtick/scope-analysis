@@ -1,59 +1,57 @@
 # Team guide: start here
 
-*Updated 26 December 2026. For all four members.*
+*Updated 27 December 2026. For all four members. Full history: [PROJECT_LOG.md](PROJECT_LOG.md).*
+
+**If you are going to code papers for the G3 check, do that before reading further.** This page shows the AI draft's result.
 
 ## Where we are
 
-**We have no confirmed research question yet.** Do not start training models.
+**We have no confirmed research question yet.** This is an independent project without a supervisor. Our goal is a paper we can publish.
 
-| Stage | Task | Status |
-|---|---|---|
-| 1 | Survey the field | Done |
-| 2 | Audit the first idea | Done |
-| 3A | Compare other ideas | Done |
-| 3B | Check novelty of the chosen idea | Done: **rejected** |
-| 3B again | Check novelty of the second idea | **Next** |
-| 4 | Feasibility, statistical power, protocol | Not started |
-| 5 | Experiments | Not started |
-| 6 | Writing and submission | Not started |
+| Idea | Result |
+|---|---|
+| Best-epoch reporting inflates survival scores | Not new |
+| Scoring rules change model rankings (C1, G1) | Rejected |
+| Slides add to age, sex, stage and grade (C3, G2) | Rejected |
+| Published gains larger than chance (C2-R) | Weak; needs a biostatistician |
+| Cheap bias correction for censored data (G4) | Close to reject |
+| Smallest detectable difference (G5) | Rejected |
+| Papers compare models under different rules (G3) | **Failed the AI draft test (1 of 15; needed 3).** Human check pending |
+| Can readers tell how models were scored? | New thought, not checked, probably weak |
+| Other directions in [TRENDS.md](TRENDS.md) | Novelty not checked |
 
-## Ideas so far
+## Not yet settled: the go/no-go test
 
-| Idea | Result | Why |
-|---|---|---|
-| Does picking the best training epoch inflate survival scores? | Rejected as a main project | The effect is long known, and a 2026 preprint tested it on similar data |
-| Does a slide add information beyond age, sex, stage and grade? | Rejected | Largely answered by two 2020 studies |
-| **How many published gains in slide-based survival prediction are larger than chance?** | **Candidate, not yet verified** | May also be rejected |
-| Does the added value of slides hold in another hospital? | Open | Needs hospital data; public data are too small |
+Branch `gonogo-test-plan` holds an agreed test plan and code (`git show origin/gonogo-test-plan:gonogo/PLAN.md`). We found no results for it.
+
+Its two main questions, whether rankings change and whether complex models beat age and stage, were later judged **not new enough to publish on their own**. The test could still be useful as practice with real models. Decide together before spending time on it.
+
+## What to do next
+
+| Order | Task | Who | Done when |
+|---|---|---|---|
+| 1 | Code IDs 3, 4, 5, 7 and 10 (they decide the G3 result) | Two members, separately | Two filled sheets |
+| 2 | Search Google Scholar with the queries in the [G3 novelty check](opportunity/G3_NOVELTY_CHECK.md) | One member | Close papers listed |
+| 3 | Meet: keep survival prediction or change direction | All | One choice written here |
+| 4 | Check novelty of the chosen direction before any training | | A verdict |
+
+**Stop rule:** if the two human codings also find fewer than 3 mixed papers, drop G3. Do not lower the limit afterwards.
 
 ## What to read (about one hour)
 
 1. This page.
-2. [Stage 3B verdict](opportunity/NOVELTY_VERIFICATION_3B.md): the latest decision.
-3. [Project audit](audit/PROJECT_AUDIT.md): what is true and what is overstated in our repository.
-4. [Feasibility comparison](opportunity/FEASIBILITY_COMPARISON.md): the part on the second idea (C2).
+2. [PROJECT_LOG.md](PROJECT_LOG.md).
+3. [Screening of the other gaps](opportunity/OTHER_GAPS_NOVELTY_SCREENING.md).
+4. [TRENDS.md](TRENDS.md), the ranked directions.
 
-**Older files are partly out of date.** Where they disagree with the Stage 3B verdict, the verdict is right. `README.md` and `CLAUDE.md` still describe the first idea.
+`README.md` and `CLAUDE.md` still describe the first idea. Where an older report disagrees with a newer one, the newer one is right.
 
 | Folder | Contents |
 |---|---|
-| `audit/` | Stage 2: claims, methods, pilot problems, scripts that re-check the numbers |
-| `opportunity/` | Stage 3: ideas, literature, evidence table (`NOVELTY_EVIDENCE_MATRIX.csv`) |
+| `audit/` | Audit of the first idea and the pilot |
+| `opportunity/` | Novelty checks, and the G3 test in `g3_pilot/` |
 | `data/`, `scripts/` | Our 4,618 papers and the search tool |
 | `pilot/` | The first small experiment |
-
-## Tasks now
-
-Write your name in the second column.
-
-| Task | Who | Done when |
-|---|---|---|
-| Ask a supervisor: can we get hospital slides with stage, grade and follow-up? | | We have a yes or no |
-| Find a biostatistician who can advise | | One agrees to meet |
-| Check [Fu et al. 2020](https://doi.org/10.1038/s43018-020-0085-8): did they adjust for stage and grade together? How many cancers? | | A note with quotes and page numbers |
-| Check [Wulczyn et al. 2020](https://doi.org/10.1371/journal.pone.0233678), Table S4 | | Same |
-
-The last two confirm the rejection of the second idea. If they show something different, tell the team before anything else.
 
 ## Search the papers
 
@@ -67,10 +65,10 @@ On Windows, use `python` instead of `python3`.
 
 ## Rules
 
-- **Check before you cite.** AI tools wrote the reports. Open the source and confirm the claim.
+- **Check before you cite.** AI tools wrote most reports. Open the source and confirm the claim.
 - **Say what you read.** "Abstract only" is fine. Pretending otherwise is not.
 - **Preprints are not peer-reviewed.** Mark them.
 - **No new model runs for a question until its plan is written down.**
 - **Never commit hospital or patient data** to this repository.
 - Work on a branch and open a pull request.
-- Record your AI use. A venue or university may require it.
+- Record your AI use. A venue may require it.
